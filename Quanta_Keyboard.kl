@@ -78,8 +78,7 @@ key 35    H                 WAKE_DROPPED
 key 36    J                 WAKE_DROPPED
 key 37    K                 WAKE_DROPPED
 key 38    L                 WAKE_DROPPED
-#key 28    DPAD_CENTER       WAKE_DROPPED
-key 28    DPAD_LEFT         WAKE_DROPPED
+key 28    DPAD_CENTER       WAKE_DROPPED
 key 109   DPAD_DOWN         WAKE_DROPPED
 
 # Row 5
