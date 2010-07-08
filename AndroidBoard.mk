@@ -67,3 +67,9 @@ $(file) : $(LOCAL_PATH)/8k_handset.kl | $(ACP)
 include $(CLEAR_VARS)
 LOCAL_SRC_FILES := Quanta_Keyboard.kcm
 include $(BUILD_KEY_CHAR_MAP)
+
+file := $(TARGET_OUT)/etc/vold.fstab
+ALL_PREBUILT += $(file)
+$(file) : $(LOCAL_PATH)/vold.fstab | $(ACP)
+	$(transform-prebuilt-to-target)
+
