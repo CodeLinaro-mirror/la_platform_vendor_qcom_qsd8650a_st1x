@@ -4,6 +4,7 @@ PRODUCT_PACKAGES := \
     VoiceDialer \
     SdkSetup
 
+PRODUCT_PACKAGE_OVERLAYS := device/qcom/qsd8650a_st1x/overlay
 
 $(call inherit-product, build/target/product/generic.mk)
 
