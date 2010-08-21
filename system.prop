@@ -23,3 +23,7 @@ ro.sf.lcd_density=240
 # system props for the data modules
 #
 ro.use_data_netmgrd=false
+
+#
+# Add Support for tethering + UMS
+ro.usb.allow.tether.ums=true
