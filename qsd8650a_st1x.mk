@@ -1,8 +1,7 @@
 PRODUCT_PACKAGES := \
     Email \
     IM \
-    VoiceDialer \
-    SdkSetup
+    VoiceDialer
 
 PRODUCT_PACKAGE_OVERLAYS := device/qcom/qsd8650a_st1x/overlay
 
