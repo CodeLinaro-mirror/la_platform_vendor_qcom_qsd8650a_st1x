@@ -29,3 +29,7 @@ ro.use_data_netmgrd=false
 #
 # Add Support for tethering + UMS
 ro.usb.allow.tether.ums=true
+
+#
+# Add proper reporting of opengles version 2
+ro.opengles.version=131072
