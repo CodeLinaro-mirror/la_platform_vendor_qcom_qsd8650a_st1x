@@ -64,7 +64,7 @@ BOARD_NO_TOUCHSCREEN := true
 BOARD_KERNEL_BASE    := 0x00000000
 BOARD_NAND_PAGE_SIZE := 2048
 
-BOARD_KERNEL_CMDLINE := console=ttyDCC0 androidboot.hardware=qcom
+BOARD_KERNEL_CMDLINE := console=ttyDCC0 androidboot.hardware=qcom ip=dhcp
 BOARD_EGL_CFG := device/qcom/$(TARGET_PRODUCT)/egl.cfg
 
 BOARD_BOOTIMAGE_PARTITION_SIZE := 0x00500000
