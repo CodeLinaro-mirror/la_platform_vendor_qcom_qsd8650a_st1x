@@ -25,7 +25,6 @@ ifeq ($(QC_PROP),true)
     HAVE_ADRENO200_SOURCE := true
     HAVE_ADRENO200_SC_SOURCE := true
     HAVE_ADRENO200_FIRMWARE := true
-    TARGET_USES_C2D_COMPOSITION := true
 
     ifneq ($(BUILD_TINY_ANDROID), true)
     BOARD_HAVE_BLUETOOTH := true
